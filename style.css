@@ -1,0 +1,47 @@
+body{
+    background: linear-gradient(rgb(4, 61, 4), rgb(52, 122, 55));
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    overflow-x: hidden;
+}main{
+    width:100vw;
+    height: 200vh;
+    margin-left:150vw;
+    transition:3s;
+}h1{
+    margin-top: 300px;
+    color:white;
+    font: bold 46px arial;
+}button{
+    width: 150px;
+    height: 75px;
+    margin: 5px;
+    background-color: rgb(7, 58, 7);
+    font: normal 24px arial;
+    color:white;
+    border-radius: 7px;
+    border: solid 1px white;
+
+    transition: transform 0.3s ease, background-color 0.3s, color 0.3s;
+}button:hover{
+
+    transform: translateY(-5px);
+    background-color: white;
+    color:black;
+}#credits{
+    margin-top:700px;
+}.studentsImg{
+    width:150px;
+    height:250px;
+}p{
+    color:white;
+}
+
+/* Classes dde Animação */
+
+.animateIn{
+    margin-left: 0;
+}.animateCredits{
+    margin-top:-100vh;
+}
