@@ -3,17 +3,17 @@ body{
     padding: 0;
     margin: 0;
     text-align: center;
-    overflow-x: hidden;
+    overflow: hidden;
 }main{
     width:100vw;
     height: 200vh;
     margin-left:150vw;
     transition:3s;
 }h1{
-    margin-top: 300px;
+    margin: 300px 0 0 0;
     color:white;
     font: bold 46px arial;
-}button{
+}.index-buttons{
     width: 150px;
     height: 75px;
     margin: 5px;
@@ -24,24 +24,93 @@ body{
     border: solid 1px white;
 
     transition: transform 0.3s ease, background-color 0.3s, color 0.3s;
-}button:hover{
-
+}.index-buttons:hover{
     transform: translateY(-5px);
     background-color: white;
     color:black;
 }#credits{
     margin-top:700px;
-}.studentsImg{
-    width:150px;
-    height:250px;
-}p{
+    width: 100vw;
+    text-align: left;
+}.figTxt{
+    width:400px;
+    float:left;
+    font: normal 22px arial;
+}#first-fig{
+    margin-left:30vw;
+}h2{
+    font: bold 32px arial;
     color:white;
+}p{
+    font: normal 22px arial;
+    color:white;
+}
+
+/* Página Info */
+
+section{
+    width:100vw;
+    height: 500vh;
+    margin-top:150vh;
+    transition:2.5s;
+}div{
+    width:100vw;
+    height:70vh;
+    margin: 12vh 0 0 8vw;
+    text-align: left;
+}.div-margin{
+    margin: 15vh 0 5vh 0;
+}.image-fig{
+    width:28vw;
+    height: 70vh;
+    margin: 0;
+    float:left;
+}.text-fig{
+    width:70vw;
+    height: 70vh;
+    margin: 0;
+}img{
+    width:400px;
+    height:250px;
+    border: solid 1px white;
+    margin: 10px 0 0;
+}h3{
+    font: bold 48px arial;
+    color:white;
+    margin:0;
+}header{
+    width:100vw;
+    margin:-100px 0;
+    transition: 1.2s;
+}.navigation{
+    margin: 10px 5px;
+    width: 60px;
+    height:60px;
+    border-radius: 100%;
+    font: normal 36px arial;
+    background-color: rgb(36, 74, 36);
+    border: solid 1px white;
+    color: white;
+
+    transition: transform 0.3s ease, background-color 0.3s, color 0.3s;
+}.navigation:hover{
+    transform: translateY(5px);
+    background-color: white;
+    color:black;
+}.txt{
+    font: normal 22px arial
 }
 
 /* Classes dde Animação */
 
 .animateIn{
     margin-left: 0;
+}.animateOut{
+    margin-left: -1500px;
 }.animateCredits{
-    margin-top:-100vh;
+    margin-top:-130vh;
+}.animateInfoIn{
+    margin-top:0;
+}.animateHeaderIn{
+    margin: 0;
 }

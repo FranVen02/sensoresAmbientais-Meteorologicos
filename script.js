@@ -1,7 +1,6 @@
 let main = document.getElementById('main')
 let startButton = document.getElementById('startButton')
 
-
 let backCreditsButton = document.getElementById('backCreditsButton')
 let creditsButton = document.getElementById('creditsButton')
 
@@ -18,10 +17,19 @@ creditsButton.addEventListener('click', () =>{
     main.classList.toggle('animateCredits')
 })
 
-backCreditsButton.addEventListener('click', () =>[
+backCreditsButton.addEventListener('click', () =>{
     
     main.classList.toggle('animateCredits')
-])
+})
+
+startButton.addEventListener('click', () =>{
+    
+    main.classList.toggle('animateOut')
+    setTimeout(()=>{
+
+        window.location.href = "info.html"
+    }, 2000)
+})
 
 
 
