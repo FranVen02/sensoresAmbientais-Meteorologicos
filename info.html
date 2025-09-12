@@ -17,7 +17,7 @@
     <section id="main2">
 
         <!------------------- 1. Introdução ------------------->
-        <div>
+        <div id="intro">
             
             <h3>Introdução</h1>
             <figure class="image-fig">
@@ -41,12 +41,12 @@
         <!------------------- 2. Temperatura e umidade ------------------->
         <div class="div-margin">
             
-            <h3>Sensores Meteorológicos e Ambientais</h3>
+            <h3>Sensores de Temperatura e Umidade</h3>
             <figure class="image-fig">
                 
                 <br>
                 
-                <img src="./resources/img2.gif">
+                <img src="./resources/img7.jpg">
                 <img src="./resources/img4.jfif">
 
             </figure>
@@ -60,7 +60,12 @@
                     <br>
                     <br>
                     Além desses, destacam-se os sensores SHT31/SHT35, produzidos pela Sensirion, que oferecem alta precisão (±0,3 °C para temperatura e ±2% para umidade relativa) e estabilidade a longo prazo, sendo indicados para aplicações industriais e HVAC. O AM2301 é outra alternativa ao DHT22, com desempenho semelhante e comunicação digital.
+                    <br>
+                    <br>
+                    Clique <a href="https://www.tinkercad.com/things/eOrxpo6LXne-sistema-de-monitoramento-da-umidade-do-solo/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits">aqui</a> para acessar um arduino que simula esse tipo de sensor.
                 </p>
+
+                
                 
             </figure>
             
@@ -69,50 +74,84 @@
         <!------------------- 3. Pressão Atmosférica ------------------->
         <div class="div-margin">
             
-            <h3>Sensores de Pressão Atmosférica</h3>
+            <h3>Sensores de Pressão Atmosférica e Altitude</h3>
             <figure class="image-fig">
                 
                 <br>
                 
-                <img src="./resources/img2.gif">
-                <img src="./resources/img4.jfif">
+                <img src="./resources/img5.jpg">
                 
             </figure>
             <figure class="text-fig">
                 
-                
+                <p class="txt">
+                    Sensores de pressão barométrica, como BMP180, BMP280 e BME280, são amplamente
+                    utilizados para medir pressão atmosférica e altitude. O BMP280 supera seu antecessor em
+                    precisão e eficiência energética, operando via protocolo I2C, o que simplifica a conexão com
+                    microcontroladores.                   
+                    <br>
+                    <br>
+                    Outros sensores importantes incluem o LPS22HB e o LPS25H, da STMicroelectronics, que apresentam alta resolução e são utilizados em drones e dispositivos vestíveis. O MS5611, por sua vez, oferece altíssima precisão, sendo empregado em aeromodelismo e monitoramento ambiental detalhado.
+                    <br>
+                    <br>
+                </p>
+                <p>
+                    Clique <a href="https://www.tinkercad.com/things/1mjbx61ZgxU-sensor-de-pressao-atmosferica/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits
+                    ">aqui</a> para acessar um arduino que simula esse tipo de sensor.
+                </p>
                 
             </figure>
             
         </div>
 
         <!------------------- 4. Velocidade e Direção ------------------->
+
         <div class="div-margin">
             
+            <h3>Sensores de Velocidade e Direção do Vento</h3>
+            <figure class="image-fig">
+                             
+                <br>
+                
+                <img src="./resources/img6.gif">
+                
+            </figure>
             <figure class="text-fig">
                 
-                
+                <p class="txt">
+                    Para medir a velocidade do vento, o anemômetro é o instrumento padrão, disponível em versões mecânicas e ultrassônicas. O anemômetro ultrassônico utiliza o tempo de propagação de ondas ultrassônicas entre transdutores para medir a velocidade do vento sem partes móveis, proporcionando maior precisão e durabilidade em ambientes adversos.                  
+                    <br>
+                    <br>
+                    Para determinar a direção do vento, utiliza-se o sensor denominado wind vane, que pode ser analógico ou digital, este último utilizando codificadores magnéticos para maior precisão. Ambos os sensores são fundamentais para estações meteorológicas completas.
+                    <br>
+                    <br>
+                </p>
                 
             </figure>
-            <figure class="image-fig">
-                
-                
-                
-            </figure>
-            
         </div>
 
         <!------------------- 5. Precipitação ------------------->
         <div class="div-margin">
             
+            <h3>Sensores de Precipitação</h3>
             <figure class="image-fig">
                 
+                <br>
                 
+                <img src="./resources/img2.gif">  
                 
             </figure>
             <figure class="text-fig">
-                
-                
+
+                <p class="txt">
+                    Sensores de precipitação permitem o monitoramento da quantidade e presença de chuva. Entre os mais utilizados, destaca-se o pluviômetro basculante (tipping bucket), que utiliza um pequeno balde que bascula ao atingir um volume predeterminado de água, gerando pulsos digitais que indicam o volume acumulado.             
+                    <br>
+                    <br>
+                    Para detectar apenas a presença de chuva, sensores como o YL-83 e FC-37 utilizam placas metálicas que variam a resistência elétrica em contato com a água. Esses sensores são amplamente usados em sistemas de irrigação inteligente.
+                    <br>
+                    <br>
+                    Clique <a href="hhttps://www.tinkercad.com/things/gbn2hjW8Y2a-sensor-de-chuva-arduino/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits   ">aqui</a> para acessar um arduino que simula esse tipo de sensor.
+                </p>
                 
             </figure>
             
@@ -121,14 +160,25 @@
         <!------------------- 6. Radiação Solar ------------------->
         <div class="div-margin">
             
-            <figure class="text-fig">
-                
-                
-                
-            </figure>
+            <h3>Sensores de Radiação Solar e Luminosidade</h3>
             <figure class="image-fig">
                 
+                <br>
                 
+                <img src="./resources/img8.jpg">  
+                
+            </figure>
+            <figure class="text-fig">
+                
+                <p class="txt">
+                    O sensor ML8511 mede a radiação ultravioleta (UV-A e UV-B) e é utilizado para calcular o índice UV em estações meteorológicas. O VEML6075 é um sensor digital que oferece compensação de luz visível, proporcionando maior precisão na medição de UV.            
+                    <br>
+                    <br>
+                    Sensores como BH1750, TSL2561 e TSL2591 medem a intensidade luminosa (lux) e são usados em automação de iluminação e estudos ambientais.
+                    <br>
+                    <br>
+                    Clique <a href="https://www.tinkercad.com/things/kkKbOXMfaIt-painel-solar-com-2-ldrs/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard">aqui</a> para acessar um arduino que simula esse tipo de sensor.
+                </p>
                 
             </figure>
             
@@ -137,94 +187,137 @@
         <!------------------- 7. Qualidade do Ar ------------------->
         <div class="div-margin">
             
+            <h3>Sensores de Qualidade do Ar e Gases</h3>
             <figure class="image-fig">
                 
+                <br>
                 
+                <img src="./resources/img9.gif" id="gasImg">  
                 
             </figure class="text-fig">
             <figure>
                 
-                
+                <p class="txt">
+                    Sensores semicondutores da série MQ detectam gases variados. Por exemplo, o MQ-2 detecta gases inflamáveis e fumaça, o MQ-7 é especializado em monóxido de carbono, e o MQ-135 é usado para detectar poluentes diversos como amônia e benzeno.    
+                    <br>
+                    <br>
+                    Sensores mais avançados incluem o CCS811, que mede compostos orgânicos voláteis (VOC) e dióxido de carbono (CO₂) com maior precisão, e sensores NDIR, como o SCD30, que oferecem leituras confiáveis de CO₂.
+                    <br>
+                    <br>
+                    Além disso, sensores ópticos como o PMS5003 monitoram partículas em suspensão (PM1.0, PM2.5 e PM10), essenciais para avaliações de poluição atmosférica.
+                    <br>
+                    <br>
+                    Clique <a href="https://www.tinkercad.com/things/5IqouJ7FTaw-o-sensor-de-gas-inflamavel/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+                    ">aqui</a> para acessar um arduino que simula esse tipo de sensor.
+                </p>
                 
             </figure>
             
         </div>
 
         <!------------------- 8. Outros ------------------->
+
         <div class="div-margin">
             
-            <figure class="text-fig">
-                
-                
-                
-            </figure>
+            <h3>Outros</h3>
             <figure class="image-fig">
                 
+                <br>
                 
+                <img src="./resources/img10.jpg"> 
+                
+            </figure>
+            <figure class="text-fig">
+                
+                <p class="txt">
+                    Sensores de umidade do solo capacitivos são utilizados para monitoramento agrícola, oferecendo maior durabilidade em relação aos sensores resistivos. Piranômetros medem a radiação solar global, importantes para estudos climáticos e eficiência de painéis solares.   
+                    <br>
+                    <br>
+                    Sensores de som, como o MAX4466 e KY-037, permitem o monitoramento do nível de ruído ambiental, usados em cidades inteligentes para controle da poluição sonora.
+                    <br>
+                    <br>
+                    Clique <a href="https://www.tinkercad.com/things/kOIuwr2odqp-projeto-do-sensor-de-som/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
+                    ">aqui</a> para acessar um arduino que simula esse tipo de sensor.
+                </p>
+                
+            </figure>
+            
+        </div>
+        
+        <!------------------- 9. Integração, Comunicação e Aplicação ------------------->
+        <div class="div-margin">
+            
+            <h3>Integração, Comunicação e Aplicação</h3>
+            <figure class="image-fig">
+                
+                <br>
+                
+                <img src="./resources/img11.gif"> 
+                
+            </figure>
+            <figure class="text-fig">
+                
+                <p class="txt">
+                    A maioria dos sensores citados comunica-se via protocolos digitais como I2C e SPI, facilitando sua conexão com microcontroladores como Arduino, ESP32 e Raspberry Pi. Alguns sensores possuem saída analógica, necessitando conversores ADC para uso em plataformas digitais.
+                    <br>
+                    <br>
+                    Os sensores ambientais e meteorológicos são empregados em diversas áreas, incluindo estações meteorológicas domésticas e profissionais, monitoramento de estufas, previsão climática local, automação predial, monitoramento urbano, controle de qualidade do ar em ambientes internos e monitoramento de áreas de risco.
+                </p>
                 
             </figure>
             
         </div>
 
-        <!------------------- 9. Outros ------------------->
-        <div  class="div-margin">
+        <!------------------- 11. Referências ------------------->
+        <div class="div-margin">
             
+        <h3>(Algumas) Referências</h3>
             <figure class="image-fig">
                 
+                <br>
                 
+                <img src="./resources/img12.gif"> 
                 
             </figure>
             <figure class="text-fig">
                 
-                
-                
+                <p class="txt-refs">
+                    <a href="https://revistaft.com.br/computacao-automotiva-open-source-com-raspberry-pi-e-arduino/">https://revistaft.com.br/computacao-automotiva-open-source-com-raspberry-pi-e-arduino/</a>
+                    <br>
+                    <br>
+                    <a href="https://sol.sbc.org.br/index.php/eradco/article/view/31893">https://sol.sbc.org.br/index.php/eradco/article/view/31893</a>
+                    <br>
+                    <br>
+                    <a href="https://www.semanticscholar.org/paper/87b4c5ce07c9c187f495812d006268a8592346df">https://www.semanticscholar.org/paper/87b4c5ce07c9c187f495812d006268a8592346df</a>
+                    <br>
+                    <br>
+                    <a href="https://revistacid.itslerdo.edu.mx/revistacid2024/CID072">https://revistacid.itslerdo.edu.mx/revistacid2024/CID072</a>
+                    <br>
+                    <br>
+                    <a href="https://www.semanticscholar.org/paper/2c70bb670b06ce2d9e3488855eb429197c6d761e">https://www.semanticscholar.org/paper/2c70bb670b06ce2d9e3488855eb429197c6d761e</a>
+                    <br>
+                    <br>
+                    <a href="https://www.semanticscholar.org/paper/25ee741341f4ba43af5a9337f220318b8016c2d5">https://www.semanticscholar.org/paper/25ee741341f4ba43af5a9337f220318b8016c2d5</a>
+                    <br>
+                    <br>
+                    <a href="https://www.semanticscholar.org/paper/aa0c35f79e7a5450d21ba1e3c9ccb29f677b48c2">https://www.semanticscholar.org/paper/aa0c35f79e7a5450d21ba1e3c9ccb29f677b48c2</a>
+                    <br>
+                    <br>
+                    
+                </p>
             </figure>
             
         </div>
 
-        <!------------------- 10. Integração e Comunicação ------------------->
+        <!------------------- 12. Fim ------------------->
         <div class="div-margin">
             
-            <figure class="text-fig">
-                
-                
-                
-            </figure>
-            <figure class="image-fig">
-                
-                
-                
-            </figure>
-            
-        </div>
+            <figure class="endFig">
 
-        <!------------------- 11. Aplicações ------------------->
-        <div class="div-margin">
-            
-            <figure class="image-fig">
-                
-                
-                
-            </figure>
-            <figure class="text-fig">
-                
-                
-                
-            </figure>
-            
-        </div>
+                <h4>Obrigado por prestar atenção!</h3>
+                <h5>Fim da Apresentação.</h4>
 
-        <!------------------- 12. Referências ------------------->
-        <div class="div-margin">
-            
-            <figure class="text-fig">
-                
-                
-                
-            </figure>
-            <figure class="text-fig">
-                
-                
+                <button class="index-buttons" id="lastButton">Home</button>
                 
             </figure>
             

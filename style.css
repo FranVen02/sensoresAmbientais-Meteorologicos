@@ -50,34 +50,34 @@ body{
 
 section{
     width:100vw;
-    height: 500vh;
+    height: 1500vh;
     margin-top:150vh;
     transition:2.5s;
 }div{
     width:100vw;
     height:70vh;
-    margin: 12vh 0 0 8vw;
+    margin: 12vh 0 40vh 0;
     text-align: left;
 }.div-margin{
-    margin: 15vh 0 5vh 0;
+    margin: 15vh 0 35vh 0;
 }.image-fig{
-    width:28vw;
+    width:25vw;
     height: 70vh;
-    margin: 0;
+    margin: 0 0 0 10vw;
     float:left;
 }.text-fig{
-    width:70vw;
+    width:80vw;
     height: 70vh;
     margin: 0;
 }img{
-    width:400px;
+    width:350px;
     height:250px;
     border: solid 1px white;
     margin: 10px 0 0;
 }h3{
     font: bold 48px arial;
     color:white;
-    margin:0;
+    margin:0 0 0 10vw;
 }header{
     width:100vw;
     margin:-100px 0;
@@ -99,6 +99,26 @@ section{
     color:black;
 }.txt{
     font: normal 22px arial
+}#intro{
+    margin-bottom:10vh;
+}#gasImg{
+    height:350px
+}.txt-refs{
+    font: normal 16px arial;
+}a{
+    color:rgb(99, 168, 190)
+}.endFig{
+    width:100vw;
+    text-align: center;
+    margin:0;
+}h4{
+    font: bold 48px arial;
+    color:white;
+    margin-bottom:0;
+}h5{
+    font: normal 22px arial;
+    margin-top:0;
+    color:white
 }
 
 /* Classes dde Animação */
@@ -108,7 +128,7 @@ section{
 }.animateOut{
     margin-left: -1500px;
 }.animateCredits{
-    margin-top:-130vh;
+    margin-top:-115vh;
 }.animateInfoIn{
     margin-top:0;
 }.animateHeaderIn{
